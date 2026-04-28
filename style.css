@@ -6,7 +6,7 @@ body {
   margin: 0;
   padding: 15px;
   font-family: Arial, sans-serif;
-  background: #386159;
+  background: #306468;
 }
 
 .container {
@@ -49,7 +49,7 @@ input {
   border-radius: 8px;
   font-size: 16px;
   font-weight: bold;
-  background: #94ACAA;
+  background: #647DBC;
   color: white;
 }
 
@@ -90,13 +90,13 @@ button:disabled {
   font-size: 15px;
 }
 
-.editBtn {
-  background: orange;
+.tomboledit {
+  background:#620665;
   color: white;
 }
 
-.hapusBtn {
-  background: #dc2626;
+.tombolhapus {
+  background: #925192;
   color: white;
 }
 
