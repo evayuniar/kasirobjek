@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>kasir cemerlang</title>
+  
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class= "container">
+   <h2> kasir cemerlang</h2>
+   
+   <div class="form-box">
+     <input type="text" id="nama" placeholder="nama Barang">
+     <input type="number" id="harga" placeholder="harga">
+     <input type="number" id="qty" placeholder="qty" value="1">
+     
+      <div class="button-group">
+        <button id ="tomboltambah" onclick="simpan()">tambah</button>
+          <button id ="tombolupdate" onclick="ubah()">update</button>
+          <button onclick="bersihkan()">reset</button>
+        
+      </div>
+   </div>
+   <div id="hasil"></div>
+ </div>
+  <script src="main.js"></script>
+</body>
+</html>
